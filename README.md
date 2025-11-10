@@ -1,6 +1,6 @@
 # Urban Scooter
 
-Project developed as part of the **TripleTen Bootcamp**.    
+Project developed as part of the **TripleTen Bootcamp**.  
 
 ---
 
